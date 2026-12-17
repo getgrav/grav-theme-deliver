@@ -1,5 +1,5 @@
 # v1.7.4
-## 12/12/2026
+## 12/17/2026
 
 1. [](#bugfix)
     * Fixed page blueprints that Grav 2.2.43 and later reject with its strict parser
